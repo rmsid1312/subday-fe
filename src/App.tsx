@@ -1,5 +1,12 @@
+import Layout from "./app/layout";
+import { AppSidebar } from "./components/app-sidebar";
+
 function App() {
-  return <div></div>;
+  return (
+    <Layout>
+      <AppSidebar />
+    </Layout>
+  );
 }
 
 export default App;
